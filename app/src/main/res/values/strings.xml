@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fitness Tracker</string>
+    <string name="workout_name_hint">Workout Name</string>
+    <string name="duration_hint">Duration (minutes)</string>
+    <string name="calories_hint">Calories Burned</string>
+    <string name="log_workout">Log Workout</string>
+    <string name="set_reminder">Set Daily Reminder</string>
+    <string name="total_calories">Total Calories Burned: %d</string>
+    <string name="no_workouts">No workouts logged yet</string>
+    <string name="workout_history">Workout History</string>
+    <string name="reminder_title">Fitness Tracker Reminder</string>
+    <string name="reminder_message">Time for your daily workout! Stay fit and healthy!</string>
+</resources>
